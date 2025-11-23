@@ -1,0 +1,11 @@
+.venv
+venv/
+__pycache__/
+*.pyc
+backend/model/*_lstm/
+frontend/.streamlit/
+backend/data/*.csv
+backend/notebooks/.ipynb_checkpoints/
+.DS_Store
+.env
+logs/
